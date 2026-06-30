@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project2</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .box{
+             
+            width: 100%;
+            height: auto;
+            background-color: rgb(80, 152, 80);
+            margin: auto;
+        }
+        
+        nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 35px;
+            background-color: white;
+        }
+             
+
+        nav > div:nth-child(2){
+            display: flex;
+            gap: 50px;
+        }
+        nav > div 
+        a{
+            color:rgb(47, 77, 47);
+            text-decoration: none;
+        } 
+
+        .hero{
+            width: 100%;
+            height: 100vh;
+            background-color: black;
+
+            display: flex;
+        }
+
+        .hero .hero-text{
+            width: 40%;
+            height: inherit;
+            background-color:rgb(138, 199, 138);
+            padding-left: 50px;
+            
+            /* font-weight: bold;
+            font-size: large;
+            color:rgb(47, 77, 47) ; */
+        }
+        .hero .hero-text .ht{
+            font-weight: bold;
+            font-size: 50px;
+            color:rgb(47, 77, 47) ;
+           /* padding-left: 10px; */
+            /* margin-top:20px ; */
+        }
+        .hero .hero-text:first-child{
+            padding-top: 50px;
+        }
+        .hero .hero-text .htl{
+            border: 1px solid gray;
+            border-radius: 10px;
+            width: 110px;
+            height: 40px;
+            background-color:rgb(47, 77, 47);
+            color: white;
+            text-align: center;
+            line-height: 32px;
+            
+            
+        }
+        .hero .hero-text a{
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero .img-section{
+            width: 60%;
+            height: inherit;
+            background-color:rgb(56, 83, 56);
+        }
+    </style>
+
+</head>
+<body>
+    <div class="box">
+        
+        <div class="nav1">
+            <nav>    
+                <div>
+                     <div><a href="">ORGAMIC</a></div>
+
+                </div>
+                <div>
+                    <div><a href="" >Home</a></div>
+                    <div><a href="">Shop</a></div>
+                    <div><a href="">About</a></div>
+                    <div><a href="">Chaster</a></div>
+                </div>
+                <div>
+                    <div><a href="">UD</a></div>
+                </div>
+            </nav>          
+        </div>
+
+        <div class="hero">
+            <div class="hero-text">
+                <div class="ht">Healthy</div>
+                <div class="ht">Organic</div>
+                <div class="ht">Food</div>
+                <div>Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+                <div class="htl"><a href="">OGA H7K</a></div>  
+
+                
+            </div>
+            <div class="img-section">
+                <img src="../Hau'Project/images/pj2.jpg" alt="">
+            </div>
+        </div>
+
+        <!-- <div class="body">
+            <div class="zi">
+                <div class="bo" id="hea">Healthy</div>
+                <div class="bo">Organic</div>
+                <div class="bo">Food</div>
+                <span>Lorem ipsum dolor sit amet.</span>
+                
+                <div class="bu"><a href="" class="a1">OGA H7K</a></div>
+            </div>
+            <div> <img src="./images/pj2.jpg" alt=""></div>
+
+        </div> -->
+        
+        
+         
+         
+    </div>
+</body>
+</html>
